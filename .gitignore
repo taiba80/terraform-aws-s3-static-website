@@ -25,3 +25,4 @@ crash.log
 
 # Windows files
 Thumbs.db
+*.swp
